@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cisco-9200l-24p",
+    "vendor": "Cisco",
+    "model": "Catalyst 9200L-24P-4G",
+    "poePorts": 24,
+    "budgetWatts": 370,
+    "standard": "802.3at (PoE+)"
+  },
+  {
+    "id": "cisco-2960x-24ps",
+    "vendor": "Cisco",
+    "model": "Catalyst 2960-X-24PS-L",
+    "poePorts": 24,
+    "budgetWatts": 370,
+    "standard": "802.3at (PoE+)"
+  },
+  {
+    "id": "ubiquiti-usw-24-poe",
+    "vendor": "Ubiquiti",
+    "model": "UniFi USW-24-PoE",
+    "poePorts": 16,
+    "budgetWatts": 95,
+    "standard": "802.3at (PoE+)"
+  },
+  {
+    "id": "ubiquiti-usw-pro-24-poe",
+    "vendor": "Ubiquiti",
+    "model": "UniFi USW-Pro-24-PoE",
+    "poePorts": 24,
+    "budgetWatts": 400,
+    "standard": "802.3bt (PoE++)"
+  },
+  {
+    "id": "mikrotik-crs328-24p",
+    "vendor": "MikroTik",
+    "model": "CRS328-24P-4S+RM",
+    "poePorts": 24,
+    "budgetWatts": 450,
+    "standard": "802.3at (PoE+)"
+  },
+  {
+    "id": "aruba-1930-24g-poe",
+    "vendor": "HPE Aruba",
+    "model": "Instant On 1930 24G PoE+ (JL684B)",
+    "poePorts": 24,
+    "budgetWatts": 370,
+    "standard": "802.3at (PoE+)"
+  }
+]

@@ -1,0 +1,18 @@
+# obk's Tools & Projects
+> Network engineer & developer portfolio — tools, labs, and projects by obk.
+
+## Main
+- [obkworks.tr](https://www.obkworks.tr): Portfolio, articles, network labs
+
+## Tools
+- [Network Device Password Vault](https://vault.obkworks.tr): Local-only encrypted credential manager for network devices
+- [UPS Runtime Calculator](https://ups.obkworks.tr): UPS battery runtime estimator
+- [PoE Budget Calculator](https://poe.obkworks.tr): PoE power budget calculator for switches
+- [obk Topology](https://topology.obkworks.tr): Network topology diagram tool
+- [obk Status](https://status.obkworks.tr): Public uptime status page
+- [NetOps](https://netops.obkworks.tr): Network operations toolset
+- [SLA Tracker](https://sla.obkworks.tr): SLA contract-to-claim tracker
+- [Invoice](https://invoice.obkworks.tr): Invoicing tool
+
+## WordPress Projects
+- [WordPress portfolio](https://www.obkworks.tr/wordpress): 6 WordPress site samples

@@ -1,0 +1,12 @@
+[
+  { "id": "af-0", "standard": "802.3af", "classLabel": "Class 0", "pseWatts": 15.4, "pdWatts": 12.95, "typicalWatts": 7.5 },
+  { "id": "af-1", "standard": "802.3af", "classLabel": "Class 1", "pseWatts": 4.0, "pdWatts": 3.84, "typicalWatts": 2.5 },
+  { "id": "af-2", "standard": "802.3af", "classLabel": "Class 2", "pseWatts": 7.0, "pdWatts": 6.49, "typicalWatts": 4.5 },
+  { "id": "af-3", "standard": "802.3af", "classLabel": "Class 3", "pseWatts": 15.4, "pdWatts": 12.95, "typicalWatts": 9.0 },
+  { "id": "at-4", "standard": "802.3at", "classLabel": "Class 4", "pseWatts": 30.0, "pdWatts": 25.5, "typicalWatts": 16.0 },
+  { "id": "bt-5", "standard": "802.3bt (Type 3)", "classLabel": "Class 5", "pseWatts": 45.0, "pdWatts": 40.0, "typicalWatts": 28.0 },
+  { "id": "bt-6", "standard": "802.3bt (Type 3)", "classLabel": "Class 6", "pseWatts": 60.0, "pdWatts": 51.0, "typicalWatts": 38.0 },
+  { "id": "bt-7", "standard": "802.3bt (Type 4)", "classLabel": "Class 7", "pseWatts": 75.0, "pdWatts": 62.0, "typicalWatts": 48.0 },
+  { "id": "bt-8", "standard": "802.3bt (Type 4)", "classLabel": "Class 8", "pseWatts": 90.0, "pdWatts": 71.3, "typicalWatts": 58.0 },
+  { "id": "custom", "standard": "Manual", "classLabel": "Custom (W)", "pseWatts": 15.0, "pdWatts": 15.0, "typicalWatts": 15.0 }
+]

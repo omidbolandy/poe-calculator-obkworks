@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PoE Budget Calculator — Switch Power Budget &amp; 802.3af/at/bt Estimator</title>
+    <meta
+      name="description"
+      content="Free client-side PoE budget calculator for network switches. Compare IEEE 802.3af/at/bt reserved vs. typical draw across 6 popular switches, model Cat5e–Cat8 cable losses and cold-boot spikes, preview ports visually, send AC draw to UPS Runtime Calculator, and export PDF, Excel, or CSV."
+    />
+    <meta
+      name="keywords"
+      content="PoE budget calculator, PoE switch power budget, 802.3af 802.3at 802.3bt calculator, PoE+ PoE++ estimator, Cat5e Cat6 Cat6A Cat7 Cat8 cable derating, switch front panel visualizer, N+1 redundant PSU, obkWorks"
+    />
+    <meta name="author" content="Omid Bolandy (obk)" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <link rel="canonical" href="https://poe.obkworks.tr/" />
+
+    <!-- hreflang -->
+    <link rel="alternate" hreflang="en" href="https://poe.obkworks.tr/en" />
+    <link rel="alternate" hreflang="fa" href="https://poe.obkworks.tr/fa" />
+    <link rel="alternate" hreflang="x-default" href="https://poe.obkworks.tr/" />
+
+    <!-- Open Graph (place og-image.jpeg 1200x630 in /public/) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OBKWorks" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fa_IR" />
+    <meta property="og:title" content="PoE Budget Calculator — obkWorks" />
+    <meta
+      property="og:description"
+      content="Plan switch PoE power budgets across 802.3af/at/bt classes with Cat5e–Cat8 cable derating, real-world vs. IEEE reserved draw, visual port panel, UPS handoff, and PDF/Excel/CSV exports."
+    />
+    <meta property="og:url" content="https://poe.obkworks.tr/" />
+    <meta property="og:image" content="https://poe.obkworks.tr/og-image.jpeg" />
+    <meta property="og:image:secure_url" content="https://poe.obkworks.tr/og-image.jpeg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="PoE Budget Calculator — Switch Power Budget &amp; 802.3af/at/bt Estimator" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PoE Budget Calculator — obkWorks" />
+    <meta
+      name="twitter:description"
+      content="Client-side PoE switch power budget calculator with 6 popular switch models, Cat5e–Cat8 derating, visual front panel, UPS AC draw handoff, and instant exports."
+    />
+    <meta name="twitter:image" content="https://poe.obkworks.tr/og-image.jpeg" />
+    <meta name="twitter:image:alt" content="PoE Budget Calculator — Switch Power Budget &amp; 802.3af/at/bt Estimator" />
+
+    <!-- Structured Data: WebApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "PoE Budget Calculator",
+        "url": "https://poe.obkworks.tr/poe-calculator",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": ["en", "fa"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Omid Bolandy (obk)",
+          "url": "https://www.obkworks.tr"
+        },
+        "relatedLink": [
+          "https://ups.obkworks.tr/",
+          "https://vault.obkworks.tr/",
+          "https://topology.obkworks.tr/"
+        ],
+        "featureList": [
+          "6 popular PoE switch presets (Cisco, Ubiquiti UniFi, MikroTik, HPE Aruba)",
+          "IEEE 802.3af/at/bt reserved vs. real-world typical power draw comparison",
+          "Cat5e, Cat6, Cat6A, Cat7, and Cat8 cable length derating (0–100m)",
+          "Cold-Boot and Night IR spike margin modeling (0–30%)",
+          "Visual port-by-port switch front panel",
+          "Estimated AC wall draw and one-click handoff to UPS Runtime Calculator",
+          "Auto-recommend upgrade switch when over budget or port limit",
+          "Sanitized PDF, Excel (xlsx), CSV, and TXT exports"
+        ],
+        "description": "Free client-side PoE budget calculator for network switches supporting IEEE 802.3af, 802.3at, and 802.3bt classes, Cat5e–Cat8 cable length derating, visual port mapping, UPS sizing handoff, and PDF/Excel/CSV exports."
+      }
+    </script>
+
+    <!-- Structured Data: obkWorks Ecosystem ItemList -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "More from the obkWorks Ecosystem",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "obk Portfolio",
+            "url": "https://www.obkworks.tr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "UPS Runtime Calculator",
+            "url": "https://ups.obkworks.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Network Device Password Vault",
+            "url": "https://vault.obkworks.tr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NetOps",
+            "url": "https://netops.obkworks.tr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "obk Topology",
+            "url": "https://topology.obkworks.tr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "SLA Tracker",
+            "url": "https://sla.obkworks.tr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Invoice",
+            "url": "https://invoice.obkworks.tr"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-brand-navy dark:text-slate-100 antialiased">
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
